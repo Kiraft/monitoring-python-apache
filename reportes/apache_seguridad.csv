@@ -1,0 +1,2 @@
+Fecha y Hora,IP,Método,Ruta,Código,Detalle
+19/May/2025:22:33:37 -0600,127.0.0.1,GET,/favicon.ico,404,"127.0.0.1 - - [19/May/2025:22:33:37 -0600] ""GET /favicon.ico HTTP/1.1"" 404 487 ""http://localhost/"" ""Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"""

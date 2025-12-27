@@ -1,0 +1,19 @@
+[Mon May 19 22:31:15.527641 2025] [mpm_event:notice] [pid 7703:tid 129815520896896] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Mon May 19 22:31:15.527755 2025] [core:notice] [pid 7703:tid 129815520896896] AH00094: Command line: '/usr/sbin/apache2'
+[Mon May 19 23:24:20.961794 2025] [mpm_event:notice] [pid 7703:tid 129815520896896] AH00492: caught SIGWINCH, shutting down gracefully
+[Tue May 20 05:35:08.449738 2025] [mpm_event:notice] [pid 1129:tid 137630230501248] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Tue May 20 05:35:08.453236 2025] [core:notice] [pid 1129:tid 137630230501248] AH00094: Command line: '/usr/sbin/apache2'
+[Tue May 20 05:44:38.231331 2025] [mpm_event:notice] [pid 1066:tid 136081519912832] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Tue May 20 05:44:38.232508 2025] [core:notice] [pid 1066:tid 136081519912832] AH00094: Command line: '/usr/sbin/apache2'
+[Tue May 20 00:14:12.772762 2025] [mpm_event:notice] [pid 1066:tid 136081519912832] AH00492: caught SIGWINCH, shutting down gracefully
+[Tue May 20 14:58:10.611317 2025] [mpm_event:notice] [pid 1053:tid 134729695532928] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Tue May 20 14:58:10.612897 2025] [core:notice] [pid 1053:tid 134729695532928] AH00094: Command line: '/usr/sbin/apache2'
+[Tue May 20 15:20:10.968639 2025] [mpm_event:notice] [pid 1053:tid 134729695532928] AH00492: caught SIGWINCH, shutting down gracefully
+[Tue May 20 15:24:45.756653 2025] [mpm_event:notice] [pid 1037:tid 125022791690112] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Tue May 20 15:24:45.757915 2025] [core:notice] [pid 1037:tid 125022791690112] AH00094: Command line: '/usr/sbin/apache2'
+[Tue May 20 15:37:18.456384 2025] [mpm_event:notice] [pid 1037:tid 125022791690112] AH00492: caught SIGWINCH, shutting down gracefully
+[Tue May 20 18:33:52.102945 2025] [mpm_event:notice] [pid 1041:tid 123473398962048] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Tue May 20 18:33:52.105569 2025] [core:notice] [pid 1041:tid 123473398962048] AH00094: Command line: '/usr/sbin/apache2'
+[Wed May 21 07:40:36.390048 2025] [mpm_event:notice] [pid 1041:tid 123473398962048] AH00492: caught SIGWINCH, shutting down gracefully
+[Wed May 21 12:12:27.701470 2025] [mpm_event:notice] [pid 1066:tid 125565745162112] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Wed May 21 12:12:27.705303 2025] [core:notice] [pid 1066:tid 125565745162112] AH00094: Command line: '/usr/sbin/apache2'
